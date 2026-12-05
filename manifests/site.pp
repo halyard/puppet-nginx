@@ -25,6 +25,7 @@ define nginx::site (
   Optional[String] $custom_file = undef,
   String $site = $title,
   Hash[String, String] $users = {},
+  Enum['pqc', 'nonpqc', 'tls12'] $tls_mode = 'pqc',
 ) {
   include nginx
 
